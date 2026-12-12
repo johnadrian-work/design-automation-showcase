@@ -1,5 +1,7 @@
 # Design automation showcase
 
+[![Design automation demo showing the One system. Every format. headline, brand selector, and Chronicle component preview.](.github/assets/hero.png)](https://johnadrian-work.github.io/design-automation-showcase/)
+
 A small, zero-dependency production pipeline turns real Culterio brand tokens into CSS, a Tailwind preset, Figma data, and multi-format SVG banners. The build runs the contrast gate, CSS compilation, banner generation, and banner QA in order. Any failed banner exits 1 before banners are copied to `docs/assets/`.
 
 The static [demo](docs/index.html) lets you switch eight brand skins on one component and inspect all generated banners. It uses local assets and works without a build step. Configure GitHub Pages to serve the repository’s `/docs` directory.
@@ -31,6 +33,8 @@ The new pipeline generates 1080×1080, 1200×628, and 300×250 SVGs for each of 
 Banner QA checks every text element, including the wordmark, against its actual solid background at a conservative 4.5:1 threshold. It estimates width using a fixed per-character advance table for monospaced text, checks vertical fit and canvas bounds, and verifies emitted SVG content matches its layout manifest. Text uses a system monospace font with a conservative 0.65em advance estimate. A deliberately bad fixture fails both headline fit and contrast.
 
 ## Results
+
+![Generated banner grid showing Chronicle and Cuget Pro designs in square, landscape, and display-ad formats.](.github/assets/banner-grid.png)
 
 The following values come from commands run in this repository:
 
