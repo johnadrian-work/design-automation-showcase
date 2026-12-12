@@ -1,0 +1,144 @@
+{
+  "$extends": "./design-tokens.json",
+  "$brand": "Chronicle",
+  "$version": "3.8.0",
+  "$updated": "2026-11-18",
+  "color": {
+    "paper": {
+      "50": "#F7F5EF",
+      "100": "#F1EEE6",
+      "200": "#E6E2D6",
+      "300": "#DCD8CB",
+      "400": "#CFCABB"
+    },
+    "ink": {
+      "900": "#111111",
+      "700": "#333333",
+      "500": "#6B6B6B",
+      "400": "#8A877F"
+    },
+    "signal": {
+      "100": "#FDE3C2",
+      "300": "#F9B45E",
+      "500": "#F5931E",
+      "600": "#E07F0A",
+      "700": "#B86400"
+    },
+    "data": {
+      "100": "#D6E5FB",
+      "200": "#A9C7F7",
+      "400": "#5B8EEB",
+      "500": "#1D5BD8",
+      "700": "#0F3C9E"
+    },
+    "alert": {
+      "500": "#E5332A",
+      "700": "#B3241D"
+    },
+    "violet": {
+      "500": "#7B2FE0"
+    },
+    "green": {
+      "500": "#1DB954"
+    },
+    "plum": {
+      "500": "#4A1030"
+    }
+  },
+  "semantic": {
+    "background": "{color.paper.100}",
+    "backgroundSecondary": "{color.paper.50}",
+    "backgroundSunken": "{color.paper.200}",
+    "foreground": "{color.ink.900}",
+    "foregroundSecondary": "{color.ink.700}",
+    "foregroundMuted": "{color.ink.500}",
+    "foregroundInverse": "{color.paper.50}",
+    "primary": "{color.data.500}",
+    "accent": "{color.signal.500}",
+    "accentHover": "{color.signal.600}",
+    "accentSoft": "{color.signal.100}",
+    "onAccent": "{color.ink.900}",
+    "highlight": "{color.signal.500}",
+    "success": "{color.green.500}",
+    "error": "{color.alert.500}",
+    "warning": "{color.signal.500}",
+    "info": "{color.data.500}",
+    "border": "{color.paper.300}",
+    "borderSubtle": "{color.paper.200}",
+    "divider": "#D6D2C6",
+    "ring": "{color.data.500}"
+  },
+  "dataviz": {
+    "categorical": [
+      "{color.data.500}",
+      "{color.signal.500}",
+      "{color.violet.500}",
+      "{color.green.500}",
+      "{color.plum.500}"
+    ],
+    "other": "{color.ink.400}",
+    "sequential": [
+      "{color.data.100}",
+      "{color.data.200}",
+      "{color.data.400}",
+      "{color.data.500}",
+      "{color.data.700}"
+    ],
+    "map": {
+      "low": "{color.data.200}",
+      "high": "{color.signal.500}",
+      "critical": "{color.alert.500}",
+      "empty": "{color.paper.300}",
+      "stroke": "{color.paper.50}",
+      "outline": "{color.ink.900}",
+      "hatch": "repeating-linear-gradient(135deg, transparent 0 4px, rgba(255,255,255,0.35) 4px 5px)",
+      "point": "{color.ink.900}"
+    },
+    "axis": "{color.ink.500}",
+    "grid": "{color.paper.300}",
+    "barRadius": "0px"
+  },
+  "typography": {
+    "display": "{typography.families.display}",
+    "heading": "{typography.families.heading}",
+    "body": "{typography.families.body}",
+    "mono": "{typography.families.mono}",
+    "stack": "'Plus Jakarta Sans', system-ui, sans-serif",
+    "headline": {
+      "weight": 800,
+      "tracking": "-0.02em",
+      "lineHeight": 1.1
+    },
+    "kpi": {
+      "weight": 800,
+      "tracking": "-0.03em",
+      "lineHeight": 1
+    },
+    "eyebrow": {
+      "weight": 600,
+      "size": "12px",
+      "tracking": "0.14em",
+      "transform": "uppercase",
+      "color": "{color.ink.500}"
+    }
+  },
+  "radius": {
+    "none": "0px",
+    "sm": "2px",
+    "badge": "6px"
+  },
+  "patterns": {
+    "highlightWord": "Wrap the key noun of the headline in a signal.500 block (background, ink.900 text, 0 radius, 0.1em horizontal padding).",
+    "eyebrow": "Small orange square (10px, signal.500) + uppercase eyebrow text above the headline.",
+    "dateBadge": "signal.500 fill, ink.900 bold text, radius.badge, top-right.",
+    "kpiRow": "Big numerals in ink.900 (typography.kpi), small muted label below; no cards, separated by whitespace and a divider rule.",
+    "sectionRule": "1px divider between side panels; no card borders or shadows.",
+    "footer": "Brand/source left in ink.500 small caps; disclaimer right."
+  },
+  "brand": {
+    "name": "Chronicle",
+    "logoColor": "{color.ink.900}",
+    "logoAccent": "{color.signal.500}",
+    "usage": "Artifacts, reports, dashboards, briefings."
+  }
+}

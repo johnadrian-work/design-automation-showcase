@@ -1,0 +1,57 @@
+{
+  "$extends": "./design-tokens.json",
+  "$brand": "John Adrian",
+  "$version": "3.0.4",
+  "$updated": "2026-07-15",
+  "semantic": {
+    "background": "#FAF6EF",
+    "backgroundSecondary": "#F6EFE2",
+    "card": "#FFFFFF",
+    "foreground": "#0F172A",
+    "foregroundSoft": "#334155",
+    "foregroundMuted": "#64748B",
+    "accent": "{color.cobalt.500}",
+    "accentHover": "{color.cobalt.600}",
+    "accentWarm": "{color.ember.500}",
+    "success": "{color.emerald.500}",
+    "error": "{color.red.500}",
+    "warning": "{color.amber.500}",
+    "border": "rgba(15,23,42,0.10)",
+    "ring": "{color.cobalt.500}",
+    "blockCream": "#F6EFE2",
+    "blockSky": "#E9F0FC",
+    "blockPeach": "#FCEEE0",
+    "blockMist": "#EEF2F6"
+  },
+  "darkVariant": {
+    "background": "#0B1220",
+    "backgroundSecondary": "#0F172A",
+    "card": "#11192B",
+    "foreground": "{color.slate.50}",
+    "accent": "{color.cobalt.400}",
+    "accentWarm": "#FB923C",
+    "border": "rgba(255,255,255,0.10)",
+    "blockSky": "#0E1A2E",
+    "blockPeach": "#1E1710"
+  },
+  "typography": {
+    "display": "Geist",
+    "heading": "{typography.families.heading}",
+    "body": "{typography.families.body}",
+    "mono": "{typography.families.mono}",
+    "stack": "'Plus Jakarta Sans', system-ui, sans-serif",
+    "displayStack": "'Geist', 'Plus Jakarta Sans', sans-serif"
+  },
+  "brand": {
+    "name": "John Adrian",
+    "tagline": "Building tools for the land and the mind.",
+    "themes": [
+      "light (primary)",
+      "dark"
+    ],
+    "logoColor": "#0F172A",
+    "logoAccent": "{color.cobalt.500}",
+    "logoAccentWarm": "{color.ember.500}"
+  },
+  "themes": {}
+}

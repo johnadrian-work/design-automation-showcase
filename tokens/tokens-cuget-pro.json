@@ -1,0 +1,91 @@
+{
+  "$extends": "./design-tokens.json",
+  "$brand": "Cuget Pro",
+  "$version": "3.0.4",
+  "$updated": "2026-07-15",
+  "semantic": {
+    "background": "#0B1220",
+    "backgroundSecondary": "#0F172A",
+    "backgroundSunken": "#1E293B",
+    "foreground": "{color.slate.50}",
+    "foregroundMuted": "{color.slate.400}",
+    "accent": "{color.violet.500}",
+    "accentHover": "#7C3AED",
+    "accentOnDark": "{color.violet.400}",
+    "success": "{color.emerald.500}",
+    "error": "{color.red.500}",
+    "warning": "{color.amber.500}",
+    "border": "#1E293B",
+    "borderSubtle": "#162135",
+    "ring": "{color.violet.500}"
+  },
+  "typography": {
+    "display": "{typography.families.display}",
+    "heading": "{typography.families.heading}",
+    "body": "{typography.families.body}",
+    "mono": "{typography.families.mono}",
+    "stack": "'Plus Jakarta Sans', system-ui, sans-serif"
+  },
+  "brand": {
+    "name": "Cuget Pro",
+    "tagline": "It remembers, so you don't have to.",
+    "logoColor": "{color.slate.50}",
+    "logoAccent": "{color.violet.500}",
+    "prompts": [
+      "$",
+      ">",
+      "⎿"
+    ],
+    "statusDotSize": "8px"
+  },
+  "themes": {
+    "light": {
+      "bg": "#F7F6FB",
+      "surface": "#FFFFFF",
+      "surfaceRaised": "#FFFFFF",
+      "surfaceSunken": "#F4F4F8",
+      "surfaceHover": "#F2F1F6",
+      "border": "#E7E6EE",
+      "borderStrong": "#8A879A",
+      "textMuted": "#545164",
+      "textSubtle": "#6B687C",
+      "primary": "#6D28D9",
+      "primaryHover": "#5B21B6",
+      "primaryFg": "{color.white}",
+      "primarySoft": "#F5F3FF",
+      "primaryText": "#6D28D9",
+      "ring": "#7C3AED",
+      "chart": {
+        "1": "#7C3AED",
+        "7": "#2E66D4",
+        "mono-1": "#5B21B6",
+        "mono-2": "#7C3AED",
+        "mono-3": "#9061EC"
+      }
+    },
+    "dark": {
+      "bg": "#0F0E17",
+      "surface": "#13101C",
+      "surfaceRaised": "#181525",
+      "surfaceSunken": "#0B0A12",
+      "surfaceHover": "#221E30",
+      "border": "#292636",
+      "borderStrong": "#737085",
+      "textMuted": "#A29FB2",
+      "textSubtle": "#9390A4",
+      "primary": "{color.violet.400}",
+      "primaryHover": "#C4B5FD",
+      "primaryFg": "#0B1220",
+      "primarySoft": "#1E1838",
+      "primaryText": "#C4B5FD",
+      "ring": "{color.violet.400}",
+      "chart": {
+        "1": "{color.violet.400}",
+        "7": "{color.cobalt.400}",
+        "mono-1": "#7C3AED",
+        "mono-2": "{color.violet.400}",
+        "mono-3": "#C4B5FD"
+      }
+    }
+  }
+}

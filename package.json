@@ -1,0 +1,14 @@
+{
+  "name": "design-automation-showcase",
+  "version": "1.0.0",
+  "description": "Token-driven multi-brand assets with automated contrast and text-fit QA.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build/contrast.mjs && node build/build-css.mjs && node build/banners.mjs && node build/qa.mjs --no-generate",
+    "figma": "node build/write-figma.mjs",
+    "qa": "node build/qa.mjs",
+    "test": "node --test && npm run qa"
+  }
+}

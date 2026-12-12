@@ -1,0 +1,44 @@
+{
+  "$extends": "./design-tokens.json",
+  "$brand": "Vatra",
+  "$version": "3.0.4",
+  "$updated": "2026-07-15",
+  "semantic": {
+    "background": "#0B1220",
+    "backgroundSecondary": "#0F172A",
+    "backgroundSunken": "#1E293B",
+    "surfaceFrost": "rgba(11,18,32,0.62)",
+    "foreground": "{color.slate.50}",
+    "foregroundMuted": "{color.slate.400}",
+    "accent": "{color.cobalt.500}",
+    "accentHover": "{color.cobalt.600}",
+    "accentOnDark": "{color.cobalt.400}",
+    "accentWarm": "{color.ember.500}",
+    "success": "{color.emerald.500}",
+    "error": "{color.red.500}",
+    "warning": "{color.amber.500}",
+    "border": "#1E293B",
+    "borderSubtle": "#162135",
+    "ring": "{color.cobalt.400}"
+  },
+  "typography": {
+    "display": "{typography.families.display}",
+    "heading": "{typography.families.heading}",
+    "body": "{typography.families.body}",
+    "mono": "{typography.families.mono}",
+    "stack": "'Plus Jakarta Sans', system-ui, sans-serif"
+  },
+  "brand": {
+    "name": "Vatra",
+    "tagline": "Your digital hearth.",
+    "logoColor": "{color.cobalt.400}",
+    "logoAccent": "{color.ember.500}",
+    "prompts": [
+      "$",
+      ">",
+      "⎿"
+    ],
+    "statusDotSize": "8px"
+  },
+  "themes": {}
+}

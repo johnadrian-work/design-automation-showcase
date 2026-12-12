@@ -1,0 +1,4 @@
+node_modules/
+dist/*
+!dist/banners/
+.browser-check/

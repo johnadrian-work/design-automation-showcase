@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A token-driven asset pipeline: eight brand skins, three banner formats, and automated contrast and text-fit checks.">
+<link rel="icon" href="data:,">
+<title>Design automation showcase</title>
+<link rel="stylesheet" href="assets/demo.css">
+<script src="assets/gallery.js" defer></script>
+<script src="assets/demo.js" defer></script>
+</head>
+<body>
+<main>
+<header><h1>One system.<br>Every format.</h1><p>Design automation showcase</p><p>Real Culterio brand tokens become reusable styles and multi-format assets. Explore the same component across brands, then inspect the generated campaign banners.</p></header>
+<section aria-labelledby="skin-title" class="workbench">
+<div><h2 id="skin-title">Change the skin.</h2><p>The content and structure stay fixed. Only the brand tokens change.</p><label for="brand">Brand skin</label><select id="brand"></select><p class="note">Dark theme variants, except Chronicle’s paper palette. System monospace keeps assets portable without font downloads.</p></div>
+<article id="preview" aria-label="Live brand preview"><span id="wordmark"></span><h3>Make room for ideas.</h3><p>One system. Every format.</p><a id="preview-link" href="#banners">Explore banners</a></article>
+</section>
+<section id="banners" aria-labelledby="banners-title"><div class="section-heading"><h2 id="banners-title">The output.</h2><p>8 brand skins × 3 sizes · SVG assets</p></div><p>Each asset is checked for text contrast and estimated text fit. Open a banner to inspect it at its native size.</p><div id="gallery"></div><noscript><p>Enable JavaScript to switch skins and display the banner gallery. You can also open SVG files in the assets folder.</p></noscript></section>
+<footer><p>John Adrian designed the brand system and directed the work. AI coding agents (Claude, Codex) wrote and tested most of the code under his review.</p><p>Checks cover specified colour pairs. Text fit is an estimate, not a rendered measurement.</p></footer>
+</main>
+</body>
+</html>

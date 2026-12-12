@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "chronicle-1080x1080",
+    "brand": "Chronicle",
+    "width": 1080,
+    "height": 1080,
+    "background": "#F1EEE6",
+    "button": {
+      "x": 64,
+      "y": 952,
+      "width": 280,
+      "height": 64,
+      "fill": "#1D5BD8"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Chronicle",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 952,
+        "boxHeight": 36,
+        "foreground": "#111111",
+        "background": "#F1EEE6"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 410.4,
+        "size": 68,
+        "boxWidth": 952,
+        "boxHeight": 88,
+        "foreground": "#111111",
+        "background": "#F1EEE6"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 520.4,
+        "size": 32,
+        "boxWidth": 952,
+        "boxHeight": 44,
+        "foreground": "#6B6B6B",
+        "background": "#F1EEE6"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 971,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#FFFFFF",
+        "background": "#1D5BD8"
+      }
+    ]
+  },
+  {
+    "id": "chronicle-1200x628",
+    "brand": "Chronicle",
+    "width": 1200,
+    "height": 628,
+    "background": "#F1EEE6",
+    "button": {
+      "x": 64,
+      "y": 500,
+      "width": 280,
+      "height": 64,
+      "fill": "#1D5BD8"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Chronicle",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 1072,
+        "boxHeight": 36,
+        "foreground": "#111111",
+        "background": "#F1EEE6"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 238.64000000000001,
+        "size": 68,
+        "boxWidth": 1072,
+        "boxHeight": 88,
+        "foreground": "#111111",
+        "background": "#F1EEE6"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 348.64,
+        "size": 32,
+        "boxWidth": 1072,
+        "boxHeight": 44,
+        "foreground": "#6B6B6B",
+        "background": "#F1EEE6"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 519,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#FFFFFF",
+        "background": "#1D5BD8"
+      }
+    ]
+  },
+  {
+    "id": "chronicle-300x250",
+    "brand": "Chronicle",
+    "width": 300,
+    "height": 250,
+    "background": "#F1EEE6",
+    "button": {
+      "x": 22,
+      "y": 192,
+      "width": 156,
+      "height": 36,
+      "fill": "#1D5BD8"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Chronicle",
+        "x": 22,
+        "y": 22,
+        "size": 16,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#111111",
+        "background": "#F1EEE6"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 22,
+        "y": 76,
+        "size": 19,
+        "boxWidth": 256,
+        "boxHeight": 30,
+        "foreground": "#111111",
+        "background": "#F1EEE6"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 22,
+        "y": 120,
+        "size": 14,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#6B6B6B",
+        "background": "#F1EEE6"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 38,
+        "y": 201,
+        "size": 14,
+        "boxWidth": 124,
+        "boxHeight": 20,
+        "foreground": "#FFFFFF",
+        "background": "#1D5BD8"
+      }
+    ]
+  },
+  {
+    "id": "cuget-pro-1080x1080",
+    "brand": "Cuget Pro",
+    "width": 1080,
+    "height": 1080,
+    "background": "#0F0E17",
+    "button": {
+      "x": 64,
+      "y": 952,
+      "width": 280,
+      "height": 64,
+      "fill": "#A78BFA"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Cuget Pro",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 952,
+        "boxHeight": 36,
+        "foreground": "#F8FAFC",
+        "background": "#0F0E17"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 410.4,
+        "size": 68,
+        "boxWidth": 952,
+        "boxHeight": 88,
+        "foreground": "#F8FAFC",
+        "background": "#0F0E17"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 520.4,
+        "size": 32,
+        "boxWidth": 952,
+        "boxHeight": 44,
+        "foreground": "#A29FB2",
+        "background": "#0F0E17"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 971,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0B1220",
+        "background": "#A78BFA"
+      }
+    ]
+  },
+  {
+    "id": "cuget-pro-1200x628",
+    "brand": "Cuget Pro",
+    "width": 1200,
+    "height": 628,
+    "background": "#0F0E17",
+    "button": {
+      "x": 64,
+      "y": 500,
+      "width": 280,
+      "height": 64,
+      "fill": "#A78BFA"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Cuget Pro",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 1072,
+        "boxHeight": 36,
+        "foreground": "#F8FAFC",
+        "background": "#0F0E17"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 238.64000000000001,
+        "size": 68,
+        "boxWidth": 1072,
+        "boxHeight": 88,
+        "foreground": "#F8FAFC",
+        "background": "#0F0E17"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 348.64,
+        "size": 32,
+        "boxWidth": 1072,
+        "boxHeight": 44,
+        "foreground": "#A29FB2",
+        "background": "#0F0E17"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 519,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0B1220",
+        "background": "#A78BFA"
+      }
+    ]
+  },
+  {
+    "id": "cuget-pro-300x250",
+    "brand": "Cuget Pro",
+    "width": 300,
+    "height": 250,
+    "background": "#0F0E17",
+    "button": {
+      "x": 22,
+      "y": 192,
+      "width": 156,
+      "height": 36,
+      "fill": "#A78BFA"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Cuget Pro",
+        "x": 22,
+        "y": 22,
+        "size": 16,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#F8FAFC",
+        "background": "#0F0E17"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 22,
+        "y": 76,
+        "size": 19,
+        "boxWidth": 256,
+        "boxHeight": 30,
+        "foreground": "#F8FAFC",
+        "background": "#0F0E17"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 22,
+        "y": 120,
+        "size": 14,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#A29FB2",
+        "background": "#0F0E17"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 38,
+        "y": 201,
+        "size": 14,
+        "boxWidth": 124,
+        "boxHeight": 20,
+        "foreground": "#0B1220",
+        "background": "#A78BFA"
+      }
+    ]
+  },
+  {
+    "id": "culterio-1080x1080",
+    "brand": "Culterio.",
+    "width": 1080,
+    "height": 1080,
+    "background": "#130E0B",
+    "button": {
+      "x": 64,
+      "y": 952,
+      "width": 280,
+      "height": 64,
+      "fill": "#FB923C"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Culterio.",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 952,
+        "boxHeight": 36,
+        "foreground": "#F8FAFC",
+        "background": "#130E0B"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 410.4,
+        "size": 68,
+        "boxWidth": 952,
+        "boxHeight": 88,
+        "foreground": "#F8FAFC",
+        "background": "#130E0B"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 520.4,
+        "size": 32,
+        "boxWidth": 952,
+        "boxHeight": 44,
+        "foreground": "#AB9F99",
+        "background": "#130E0B"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 971,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0B1220",
+        "background": "#FB923C"
+      }
+    ]
+  },
+  {
+    "id": "culterio-1200x628",
+    "brand": "Culterio.",
+    "width": 1200,
+    "height": 628,
+    "background": "#130E0B",
+    "button": {
+      "x": 64,
+      "y": 500,
+      "width": 280,
+      "height": 64,
+      "fill": "#FB923C"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Culterio.",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 1072,
+        "boxHeight": 36,
+        "foreground": "#F8FAFC",
+        "background": "#130E0B"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 238.64000000000001,
+        "size": 68,
+        "boxWidth": 1072,
+        "boxHeight": 88,
+        "foreground": "#F8FAFC",
+        "background": "#130E0B"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 348.64,
+        "size": 32,
+        "boxWidth": 1072,
+        "boxHeight": 44,
+        "foreground": "#AB9F99",
+        "background": "#130E0B"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 519,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0B1220",
+        "background": "#FB923C"
+      }
+    ]
+  },
+  {
+    "id": "culterio-300x250",
+    "brand": "Culterio.",
+    "width": 300,
+    "height": 250,
+    "background": "#130E0B",
+    "button": {
+      "x": 22,
+      "y": 192,
+      "width": 156,
+      "height": 36,
+      "fill": "#FB923C"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Culterio.",
+        "x": 22,
+        "y": 22,
+        "size": 16,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#F8FAFC",
+        "background": "#130E0B"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 22,
+        "y": 76,
+        "size": 19,
+        "boxWidth": 256,
+        "boxHeight": 30,
+        "foreground": "#F8FAFC",
+        "background": "#130E0B"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 22,
+        "y": 120,
+        "size": 14,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#AB9F99",
+        "background": "#130E0B"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 38,
+        "y": 201,
+        "size": 14,
+        "boxWidth": 124,
+        "boxHeight": 20,
+        "foreground": "#0B1220",
+        "background": "#FB923C"
+      }
+    ]
+  },
+  {
+    "id": "ferma-1080x1080",
+    "brand": "Ferma",
+    "width": 1080,
+    "height": 1080,
+    "background": "#0C110C",
+    "button": {
+      "x": 64,
+      "y": 952,
+      "width": 280,
+      "height": 64,
+      "fill": "#8AB88E"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Ferma",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 952,
+        "boxHeight": 36,
+        "foreground": "#F8FAFC",
+        "background": "#0C110C"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 410.4,
+        "size": 68,
+        "boxWidth": 952,
+        "boxHeight": 88,
+        "foreground": "#F8FAFC",
+        "background": "#0C110C"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 520.4,
+        "size": 32,
+        "boxWidth": 952,
+        "boxHeight": 44,
+        "foreground": "#9BA59C",
+        "background": "#0C110C"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 971,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0B1220",
+        "background": "#8AB88E"
+      }
+    ]
+  },
+  {
+    "id": "ferma-1200x628",
+    "brand": "Ferma",
+    "width": 1200,
+    "height": 628,
+    "background": "#0C110C",
+    "button": {
+      "x": 64,
+      "y": 500,
+      "width": 280,
+      "height": 64,
+      "fill": "#8AB88E"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Ferma",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 1072,
+        "boxHeight": 36,
+        "foreground": "#F8FAFC",
+        "background": "#0C110C"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 238.64000000000001,
+        "size": 68,
+        "boxWidth": 1072,
+        "boxHeight": 88,
+        "foreground": "#F8FAFC",
+        "background": "#0C110C"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 348.64,
+        "size": 32,
+        "boxWidth": 1072,
+        "boxHeight": 44,
+        "foreground": "#9BA59C",
+        "background": "#0C110C"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 519,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0B1220",
+        "background": "#8AB88E"
+      }
+    ]
+  },
+  {
+    "id": "ferma-300x250",
+    "brand": "Ferma",
+    "width": 300,
+    "height": 250,
+    "background": "#0C110C",
+    "button": {
+      "x": 22,
+      "y": 192,
+      "width": 156,
+      "height": 36,
+      "fill": "#8AB88E"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Ferma",
+        "x": 22,
+        "y": 22,
+        "size": 16,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#F8FAFC",
+        "background": "#0C110C"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 22,
+        "y": 76,
+        "size": 19,
+        "boxWidth": 256,
+        "boxHeight": 30,
+        "foreground": "#F8FAFC",
+        "background": "#0C110C"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 22,
+        "y": 120,
+        "size": 14,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#9BA59C",
+        "background": "#0C110C"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 38,
+        "y": 201,
+        "size": 14,
+        "boxWidth": 124,
+        "boxHeight": 20,
+        "foreground": "#0B1220",
+        "background": "#8AB88E"
+      }
+    ]
+  },
+  {
+    "id": "john-adrian-1080x1080",
+    "brand": "John Adrian",
+    "width": 1080,
+    "height": 1080,
+    "background": "#0A0F1A",
+    "button": {
+      "x": 64,
+      "y": 952,
+      "width": 280,
+      "height": 64,
+      "fill": "#5B9DFF"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "John Adrian",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 952,
+        "boxHeight": 36,
+        "foreground": "#F8FAFC",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 410.4,
+        "size": 68,
+        "boxWidth": 952,
+        "boxHeight": 88,
+        "foreground": "#F8FAFC",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 520.4,
+        "size": 32,
+        "boxWidth": 952,
+        "boxHeight": 44,
+        "foreground": "#94A3B8",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 971,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0B1220",
+        "background": "#5B9DFF"
+      }
+    ]
+  },
+  {
+    "id": "john-adrian-1200x628",
+    "brand": "John Adrian",
+    "width": 1200,
+    "height": 628,
+    "background": "#0A0F1A",
+    "button": {
+      "x": 64,
+      "y": 500,
+      "width": 280,
+      "height": 64,
+      "fill": "#5B9DFF"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "John Adrian",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 1072,
+        "boxHeight": 36,
+        "foreground": "#F8FAFC",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 238.64000000000001,
+        "size": 68,
+        "boxWidth": 1072,
+        "boxHeight": 88,
+        "foreground": "#F8FAFC",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 348.64,
+        "size": 32,
+        "boxWidth": 1072,
+        "boxHeight": 44,
+        "foreground": "#94A3B8",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 519,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0B1220",
+        "background": "#5B9DFF"
+      }
+    ]
+  },
+  {
+    "id": "john-adrian-300x250",
+    "brand": "John Adrian",
+    "width": 300,
+    "height": 250,
+    "background": "#0A0F1A",
+    "button": {
+      "x": 22,
+      "y": 192,
+      "width": 156,
+      "height": 36,
+      "fill": "#5B9DFF"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "John Adrian",
+        "x": 22,
+        "y": 22,
+        "size": 16,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#F8FAFC",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 22,
+        "y": 76,
+        "size": 19,
+        "boxWidth": 256,
+        "boxHeight": 30,
+        "foreground": "#F8FAFC",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 22,
+        "y": 120,
+        "size": 14,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#94A3B8",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 38,
+        "y": 201,
+        "size": 14,
+        "boxWidth": 124,
+        "boxHeight": 20,
+        "foreground": "#0B1220",
+        "background": "#5B9DFF"
+      }
+    ]
+  },
+  {
+    "id": "studio-1080x1080",
+    "brand": "Studio",
+    "width": 1080,
+    "height": 1080,
+    "background": "#0C110C",
+    "button": {
+      "x": 64,
+      "y": 952,
+      "width": 280,
+      "height": 64,
+      "fill": "#8AB88E"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Studio",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 952,
+        "boxHeight": 36,
+        "foreground": "#F8FAFC",
+        "background": "#0C110C"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 410.4,
+        "size": 68,
+        "boxWidth": 952,
+        "boxHeight": 88,
+        "foreground": "#F8FAFC",
+        "background": "#0C110C"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 520.4,
+        "size": 32,
+        "boxWidth": 952,
+        "boxHeight": 44,
+        "foreground": "#9BA59C",
+        "background": "#0C110C"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 971,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0B1220",
+        "background": "#8AB88E"
+      }
+    ]
+  },
+  {
+    "id": "studio-1200x628",
+    "brand": "Studio",
+    "width": 1200,
+    "height": 628,
+    "background": "#0C110C",
+    "button": {
+      "x": 64,
+      "y": 500,
+      "width": 280,
+      "height": 64,
+      "fill": "#8AB88E"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Studio",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 1072,
+        "boxHeight": 36,
+        "foreground": "#F8FAFC",
+        "background": "#0C110C"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 238.64000000000001,
+        "size": 68,
+        "boxWidth": 1072,
+        "boxHeight": 88,
+        "foreground": "#F8FAFC",
+        "background": "#0C110C"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 348.64,
+        "size": 32,
+        "boxWidth": 1072,
+        "boxHeight": 44,
+        "foreground": "#9BA59C",
+        "background": "#0C110C"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 519,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0B1220",
+        "background": "#8AB88E"
+      }
+    ]
+  },
+  {
+    "id": "studio-300x250",
+    "brand": "Studio",
+    "width": 300,
+    "height": 250,
+    "background": "#0C110C",
+    "button": {
+      "x": 22,
+      "y": 192,
+      "width": 156,
+      "height": 36,
+      "fill": "#8AB88E"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Studio",
+        "x": 22,
+        "y": 22,
+        "size": 16,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#F8FAFC",
+        "background": "#0C110C"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 22,
+        "y": 76,
+        "size": 19,
+        "boxWidth": 256,
+        "boxHeight": 30,
+        "foreground": "#F8FAFC",
+        "background": "#0C110C"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 22,
+        "y": 120,
+        "size": 14,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#9BA59C",
+        "background": "#0C110C"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 38,
+        "y": 201,
+        "size": 14,
+        "boxWidth": 124,
+        "boxHeight": 20,
+        "foreground": "#0B1220",
+        "background": "#8AB88E"
+      }
+    ]
+  },
+  {
+    "id": "vatra-v7-1080x1080",
+    "brand": "Vatra V7",
+    "width": 1080,
+    "height": 1080,
+    "background": "#0F181B",
+    "button": {
+      "x": 64,
+      "y": 952,
+      "width": 280,
+      "height": 64,
+      "fill": "#D4A359"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Vatra V7",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 952,
+        "boxHeight": 36,
+        "foreground": "#EEF2F0",
+        "background": "#0F181B"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 410.4,
+        "size": 68,
+        "boxWidth": 952,
+        "boxHeight": 88,
+        "foreground": "#EEF2F0",
+        "background": "#0F181B"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 520.4,
+        "size": 32,
+        "boxWidth": 952,
+        "boxHeight": 44,
+        "foreground": "#9AADB3",
+        "background": "#0F181B"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 971,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0F181B",
+        "background": "#D4A359"
+      }
+    ]
+  },
+  {
+    "id": "vatra-v7-1200x628",
+    "brand": "Vatra V7",
+    "width": 1200,
+    "height": 628,
+    "background": "#0F181B",
+    "button": {
+      "x": 64,
+      "y": 500,
+      "width": 280,
+      "height": 64,
+      "fill": "#D4A359"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Vatra V7",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 1072,
+        "boxHeight": 36,
+        "foreground": "#EEF2F0",
+        "background": "#0F181B"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 238.64000000000001,
+        "size": 68,
+        "boxWidth": 1072,
+        "boxHeight": 88,
+        "foreground": "#EEF2F0",
+        "background": "#0F181B"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 348.64,
+        "size": 32,
+        "boxWidth": 1072,
+        "boxHeight": 44,
+        "foreground": "#9AADB3",
+        "background": "#0F181B"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 519,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0F181B",
+        "background": "#D4A359"
+      }
+    ]
+  },
+  {
+    "id": "vatra-v7-300x250",
+    "brand": "Vatra V7",
+    "width": 300,
+    "height": 250,
+    "background": "#0F181B",
+    "button": {
+      "x": 22,
+      "y": 192,
+      "width": 156,
+      "height": 36,
+      "fill": "#D4A359"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Vatra V7",
+        "x": 22,
+        "y": 22,
+        "size": 16,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#EEF2F0",
+        "background": "#0F181B"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 22,
+        "y": 76,
+        "size": 19,
+        "boxWidth": 256,
+        "boxHeight": 30,
+        "foreground": "#EEF2F0",
+        "background": "#0F181B"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 22,
+        "y": 120,
+        "size": 14,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#9AADB3",
+        "background": "#0F181B"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 38,
+        "y": 201,
+        "size": 14,
+        "boxWidth": 124,
+        "boxHeight": 20,
+        "foreground": "#0F181B",
+        "background": "#D4A359"
+      }
+    ]
+  },
+  {
+    "id": "vatra-1080x1080",
+    "brand": "Vatra",
+    "width": 1080,
+    "height": 1080,
+    "background": "#0A0F1A",
+    "button": {
+      "x": 64,
+      "y": 952,
+      "width": 280,
+      "height": 64,
+      "fill": "#5B9DFF"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Vatra",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 952,
+        "boxHeight": 36,
+        "foreground": "#F8FAFC",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 410.4,
+        "size": 68,
+        "boxWidth": 952,
+        "boxHeight": 88,
+        "foreground": "#F8FAFC",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 520.4,
+        "size": 32,
+        "boxWidth": 952,
+        "boxHeight": 44,
+        "foreground": "#94A3B8",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 971,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0B1220",
+        "background": "#5B9DFF"
+      }
+    ]
+  },
+  {
+    "id": "vatra-1200x628",
+    "brand": "Vatra",
+    "width": 1200,
+    "height": 628,
+    "background": "#0A0F1A",
+    "button": {
+      "x": 64,
+      "y": 500,
+      "width": 280,
+      "height": 64,
+      "fill": "#5B9DFF"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Vatra",
+        "x": 64,
+        "y": 64,
+        "size": 28,
+        "boxWidth": 1072,
+        "boxHeight": 36,
+        "foreground": "#F8FAFC",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 64,
+        "y": 238.64000000000001,
+        "size": 68,
+        "boxWidth": 1072,
+        "boxHeight": 88,
+        "foreground": "#F8FAFC",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 64,
+        "y": 348.64,
+        "size": 32,
+        "boxWidth": 1072,
+        "boxHeight": 44,
+        "foreground": "#94A3B8",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 92,
+        "y": 519,
+        "size": 26,
+        "boxWidth": 224,
+        "boxHeight": 36,
+        "foreground": "#0B1220",
+        "background": "#5B9DFF"
+      }
+    ]
+  },
+  {
+    "id": "vatra-300x250",
+    "brand": "Vatra",
+    "width": 300,
+    "height": 250,
+    "background": "#0A0F1A",
+    "button": {
+      "x": 22,
+      "y": 192,
+      "width": 156,
+      "height": 36,
+      "fill": "#5B9DFF"
+    },
+    "texts": [
+      {
+        "role": "wordmark",
+        "value": "Vatra",
+        "x": 22,
+        "y": 22,
+        "size": 16,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#F8FAFC",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "headline",
+        "value": "Make room for ideas.",
+        "x": 22,
+        "y": 76,
+        "size": 19,
+        "boxWidth": 256,
+        "boxHeight": 30,
+        "foreground": "#F8FAFC",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "subline",
+        "value": "One system. Every format.",
+        "x": 22,
+        "y": 120,
+        "size": 14,
+        "boxWidth": 256,
+        "boxHeight": 22,
+        "foreground": "#94A3B8",
+        "background": "#0A0F1A"
+      },
+      {
+        "role": "cta",
+        "value": "Explore ideas",
+        "x": 38,
+        "y": 201,
+        "size": 14,
+        "boxWidth": 124,
+        "boxHeight": 20,
+        "foreground": "#0B1220",
+        "background": "#5B9DFF"
+      }
+    ]
+  }
+]

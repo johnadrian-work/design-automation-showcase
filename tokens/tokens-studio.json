@@ -1,0 +1,101 @@
+{
+  "$extends": "./design-tokens.json",
+  "$brand": "Studio",
+  "$version": "3.0.4",
+  "$updated": "2026-07-15",
+  "semantic": {
+    "background": "#0B1220",
+    "backgroundSecondary": "#0F172A",
+    "backgroundSunken": "#1E293B",
+    "foreground": "{color.slate.50}",
+    "foregroundMuted": "{color.slate.400}",
+    "accent": "{color.forest.brand}",
+    "accentHover": "{color.forest.700}",
+    "accentOnDark": "{color.forest.300}",
+    "accentWarm": "{color.gold.400}",
+    "success": "{color.emerald.500}",
+    "error": "{color.red.500}",
+    "warning": "{color.amber.500}",
+    "border": "#1E293B",
+    "borderSubtle": "#162135",
+    "ring": "{color.forest.400}"
+  },
+  "typography": {
+    "display": "{typography.families.display}",
+    "heading": "{typography.families.heading}",
+    "body": "{typography.families.body}",
+    "mono": "{typography.families.mono}",
+    "stack": "'Plus Jakarta Sans', system-ui, sans-serif"
+  },
+  "brand": {
+    "name": "Studio",
+    "fullName": "Culterio Studio",
+    "tagline": "Your workshop.",
+    "logoColor": "{color.forest.300}",
+    "logoAccent": "{color.gold.400}",
+    "prompts": [
+      "$",
+      ">",
+      "⎿"
+    ],
+    "statusDotSize": "8px"
+  },
+  "themes": {
+    "light": {
+      "bg": "#F5F7F5",
+      "surface": "#FFFFFF",
+      "surfaceRaised": "#FFFFFF",
+      "surfaceSunken": "#F3F5F3",
+      "surfaceHover": "#F0F3F0",
+      "border": "#E5E9E5",
+      "borderStrong": "#838D84",
+      "textMuted": "#4D574E",
+      "textSubtle": "#646E65",
+      "primary": "{color.forest.600}",
+      "primaryHover": "{color.forest.700}",
+      "primaryFg": "{color.white}",
+      "primarySoft": "{color.forest.50}",
+      "primaryText": "{color.forest.600}",
+      "ring": "{color.forest.500}",
+      "accent": "{color.gold.500}",
+      "accentHover": "{color.gold.400}",
+      "accentFg": "#0B1220",
+      "accentSoft": "#FDF6E3",
+      "chart": {
+        "1": "{color.forest.500}",
+        "2": "{color.gold.600}",
+        "mono-1": "{color.forest.700}",
+        "mono-2": "{color.forest.500}",
+        "mono-3": "{color.forest.400}"
+      }
+    },
+    "dark": {
+      "bg": "#0C110C",
+      "surface": "#0E140E",
+      "surfaceRaised": "#121A13",
+      "surfaceSunken": "#080C09",
+      "surfaceHover": "#1B241C",
+      "border": "#232B24",
+      "borderStrong": "#6B766C",
+      "textMuted": "#9BA59C",
+      "textSubtle": "#8B968C",
+      "primary": "{color.forest.300}",
+      "primaryHover": "{color.forest.200}",
+      "primaryFg": "#0B1220",
+      "primarySoft": "#14241A",
+      "primaryText": "{color.forest.200}",
+      "ring": "{color.forest.300}",
+      "accent": "{color.gold.400}",
+      "accentHover": "#F2CF7A",
+      "accentFg": "#0B1220",
+      "accentSoft": "#2A220C",
+      "chart": {
+        "1": "{color.forest.300}",
+        "2": "{color.gold.400}",
+        "mono-1": "{color.forest.400}",
+        "mono-2": "{color.forest.300}",
+        "mono-3": "{color.forest.200}"
+      }
+    }
+  }
+}

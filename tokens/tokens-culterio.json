@@ -1,0 +1,99 @@
+{
+  "$extends": "./design-tokens.json",
+  "$brand": "Culterio.",
+  "$version": "3.0.4",
+  "$updated": "2026-07-15",
+  "semantic": {
+    "background": "#0B1220",
+    "backgroundSecondary": "#0F172A",
+    "backgroundSunken": "#1E293B",
+    "foreground": "{color.slate.50}",
+    "foregroundMuted": "{color.slate.400}",
+    "accent": "{color.ember.500}",
+    "accentHover": "{color.ember.600}",
+    "accentOnDark": "{color.ember.400}",
+    "success": "{color.emerald.500}",
+    "error": "{color.red.500}",
+    "warning": "{color.amber.500}",
+    "border": "#1E293B",
+    "borderSubtle": "#162135",
+    "ring": "{color.ember.500}"
+  },
+  "typography": {
+    "display": "{typography.families.display}",
+    "heading": "{typography.families.heading}",
+    "body": "{typography.families.body}",
+    "mono": "{typography.families.mono}",
+    "stack": "'Plus Jakarta Sans', system-ui, sans-serif"
+  },
+  "brand": {
+    "name": "Culterio.",
+    "tagline": "Building tools for the land and the mind.",
+    "logoColor": "{color.slate.50}",
+    "logoAccent": "{color.ember.500}",
+    "prompts": [
+      "$",
+      ">",
+      "⎿"
+    ],
+    "statusDotSize": "8px"
+  },
+  "themes": {
+    "light": {
+      "bg": "#F9F6F5",
+      "surface": "#FFFFFF",
+      "surfaceRaised": "#FFFFFF",
+      "surfaceSunken": "#F6F4F3",
+      "surfaceHover": "#F4F1EF",
+      "border": "#EBE6E4",
+      "borderStrong": "#938782",
+      "textMuted": "#5C514C",
+      "textSubtle": "#746863",
+      "primary": "{color.ember.600}",
+      "primaryHover": "{color.ember.500}",
+      "primaryFg": "#0B1220",
+      "primarySoft": "{color.ember.50}",
+      "primaryText": "{color.ember.700}",
+      "accent": "{color.cobalt.500}",
+      "accentHover": "{color.cobalt.600}",
+      "accentFg": "{color.white}",
+      "accentSoft": "{color.cobalt.50}",
+      "ring": "{color.ember.700}",
+      "chart": {
+        "1": "{color.ember.600}",
+        "2": "#2E66D4",
+        "mono-1": "{color.ember.800}",
+        "mono-2": "{color.ember.600}",
+        "mono-3": "#E0692A"
+      }
+    },
+    "dark": {
+      "bg": "#130E0B",
+      "surface": "#18100D",
+      "surfaceRaised": "#1F1511",
+      "surfaceSunken": "#0F0A08",
+      "surfaceHover": "#291F1A",
+      "border": "#302622",
+      "borderStrong": "#7C706A",
+      "textMuted": "#AB9F99",
+      "textSubtle": "#9C908A",
+      "primary": "{color.ember.400}",
+      "primaryHover": "{color.ember.300}",
+      "primaryFg": "#0B1220",
+      "primarySoft": "#2A1A10",
+      "primaryText": "{color.ember.300}",
+      "accent": "{color.cobalt.400}",
+      "accentHover": "{color.cobalt.300}",
+      "accentFg": "#0B1220",
+      "accentSoft": "#12223D",
+      "ring": "{color.ember.400}",
+      "chart": {
+        "1": "{color.ember.400}",
+        "2": "{color.cobalt.400}",
+        "mono-1": "{color.ember.600}",
+        "mono-2": "{color.ember.400}",
+        "mono-3": "{color.ember.200}"
+      }
+    }
+  }
+}

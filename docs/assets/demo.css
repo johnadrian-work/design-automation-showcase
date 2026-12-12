@@ -1,0 +1,33 @@
+:root { color-scheme: light; font-family: ui-sans-serif, system-ui, sans-serif; color: #14211f; background: #f4f3ef; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; }
+main { max-width: 1280px; margin: auto; padding: 64px 40px 32px; }
+h1 { font-size: clamp(3rem, 8vw, 6rem); line-height: 1.02; letter-spacing: -.04em; margin: 0 0 28px; }
+h2 { font-size: 2rem; letter-spacing: -.03em; margin: 0 0 16px; }
+p { line-height: 1.6; max-width: 65ch; }
+header { padding-bottom: 48px; }
+header > p:first-of-type { font-weight: 700; }
+.workbench { display: grid; grid-template-columns: 1fr 1.2fr; gap: 64px; padding: 48px 0 64px; border-top: 1px solid #918b7e; }
+label { display: block; font-weight: 600; margin: 28px 0 8px; }
+select { font: inherit; width: 100%; max-width: 300px; padding: 12px; color: inherit; background: #fff; border: 1px solid #55635f; border-radius: 4px; }
+.note { font-size: .9rem; color: #55635f; }
+#preview { padding: clamp(24px, 4vw, 48px); background: var(--bg); color: var(--text); font-family: monospace; align-self: center; }
+#wordmark { font-size: 1rem; }
+#preview h3 { font-size: clamp(1.7rem, 3vw, 2.8rem); margin: 40px 0 16px; line-height: 1.2; }
+#preview p { color: var(--muted); }
+#preview-link { display: inline-block; padding: 16px 22px; margin-top: 20px; background: var(--primary); color: var(--primary-fg); text-decoration: none; border-radius: 6px; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 3px solid #1d5bd8; outline-offset: 5px; }
+::selection { color: #fff; background: #1d5bd8; }
+.section-heading { display: flex; justify-content: space-between; gap: 24px; align-items: baseline; border-top: 1px solid #918b7e; padding-top: 40px; }
+.brand-group { margin: 40px 0 56px; }
+.brand-group h3 { font-size: 1.3rem; }
+.asset-grid { display: grid; grid-template-columns: 1fr 1.11fr .65fr; gap: 24px; align-items: start; }
+figure { margin: 0; }
+figure a { display: block; }
+img { width: 100%; height: auto; display: block; }
+figcaption { font-size: .85rem; margin-top: 12px; color: #55635f; }
+footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid #918b7e; font-size: .85rem; color: #55635f; }
+@media (max-width: 720px) { main { padding: 36px 20px; } .workbench { grid-template-columns: 1fr; gap: 28px; } .asset-grid { grid-template-columns: 1fr; } figure { max-width: 480px; } .section-heading { display: block; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

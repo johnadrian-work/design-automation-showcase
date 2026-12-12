@@ -1,0 +1,52 @@
+{
+  "$extends": "./design-tokens.json",
+  "$brand": "Vatra V7",
+  "$version": "1.0.0",
+  "$updated": "2026-11-25",
+  "themes": {
+    "light": {
+      "bg": "#F4F3EF",
+      "surface": "#FFFFFF",
+      "surfaceRaised": "#EDEBE5",
+      "surfaceSunken": "#EDEBE5",
+      "surfaceHover": "#E4E1D9",
+      "border": "#DDD9D0",
+      "borderStrong": "#918B7E",
+      "text": "#14211F",
+      "textMuted": "#55635F",
+      "textSubtle": "#5A6662",
+      "primary": "#9A6B1F",
+      "primaryHover": "#86591A",
+      "primaryFg": "#FFFFFF",
+      "primarySoft": "#F3EDE4",
+      "primaryText": "#7E5414",
+      "accent": "#9A6B1F",
+      "accentHover": "#86591A",
+      "accentFg": "#FFFFFF",
+      "accentSoft": "#F3EDE4",
+      "ring": "#9A6B1F"
+    },
+    "dark": {
+      "bg": "#0F181B",
+      "surface": "#152227",
+      "surfaceRaised": "#1C2D33",
+      "surfaceSunken": "#0F181B",
+      "surfaceHover": "#22363D",
+      "border": "#263A42",
+      "borderStrong": "#556F79",
+      "text": "#EEF2F0",
+      "textMuted": "#9AADB3",
+      "textSubtle": "#8C9FA5",
+      "primary": "#D4A359",
+      "primaryHover": "#E0B26A",
+      "primaryFg": "#0F181B",
+      "primarySoft": "#30342E",
+      "primaryText": "#E2B871",
+      "accent": "#D4A359",
+      "accentHover": "#E0B26A",
+      "accentFg": "#0F181B",
+      "accentSoft": "#30342E",
+      "ring": "#D4A359"
+    }
+  }
+}
